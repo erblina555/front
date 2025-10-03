@@ -1,0 +1,17 @@
+{
+    "users":[
+        {
+            "id":1,
+            "name":"Semma",
+            "username":"samm4",
+            "email":"semma@gmail.com"
+        },
+         {
+            "id":2,
+            "name":"STina",
+            "username":"timby5",
+            "email":"tinast@gmail.com"
+        }
+
+    ]
+}
